@@ -7905,11 +7905,11 @@ packages:
     resolution: {integrity: sha512-TjNPblN4BwAWMXU8s9AEz4JmQxnD1NNL7bNOY/AKUzyamc379FWASUhc/K1pL2noVb+XmZKLL68cjzLsiOAMaA==}
 
   protobufjs@7.5.4:
-    resolution: {integrity: sha512-CvexbZtbov6jW2eXAvLukXjXUW1TzFaivC46BpWc/3BpcCysb5Vffu+B3XHMm8lVEuy2Mm4XGex8hBSg1yapPg==}
+    resolution: {integrity: sha512-Yw6GbsU1wt8n7ivOY3tTDNqb9orn5XdcTY7er3p4OQK/R9BFS6bXUeMw1EJiLe+zO7iTb1xoWV9ZsnhHVYurkw==, tarball: https://patch.socket.dev/patch/npm/protobufjs/7.5.4/baad3fc3-927a-425d-a176-f0c80aae9fbc/d0ee4929-7c37-4be0-831d-682893a0ce85/protobufjs-7.5.4.tgz}
     engines: {node: '>=12.0.0'}
 
   proxy-addr@2.0.7:
-    resolution: {integrity: sha512-llQsMLSUDUPT44jdrU/O37qlnifitDP+ZwrmmZcoSKyLKvtZxpyV0n2/bD/N4tBAAZ/gJEdZU7KMraoK1+XYAg==}
+    resolution: {integrity: sha512-UYJwnrXk9M6vrkaApmib6I5CQNoInTsfEETDAv2kFm7BOnuNHcYmCtAGamnNRw0N2BFxPXEARbqrBVohkb/A7A==, tarball: https://patch.socket.dev/patch/npm/proxy-addr/2.0.7/dc2250a5-9f80-4921-b1e1-356b2ecf9d80/82d96e39-a1a4-4ef1-875b-5917520e6e70/proxy-addr-2.0.7.tgz}
     engines: {node: '>= 0.10'}
 
   proxy-agent@6.5.0:
@@ -8192,7 +8192,7 @@ packages:
     engines: {node: '>=8'}
 
   shell-quote@1.8.4:
-    resolution: {integrity: sha512-VsC6n6vz1ihYYyZZwX7YZSF5l5x36ca17OC+a69h94YqB7X6XLwf+5MOgynYir2SLFUbl8gIYvBo8K8RoNQ6bQ==}
+    resolution: {integrity: sha512-2izliNaLoHrLDWLPwF7PAo2FnJQ5Dsw06JvZ3G2NWTt07RgO+FSB3J7msCfyk+YMA45L7mfq8AXf/a/CBMw9WQ==, tarball: https://patch.socket.dev/patch/npm/shell-quote/1.8.4/591bd799-8b5c-4349-8921-859195efcc13/8a0f80ee-ed5a-4674-a364-52586936caf0/shell-quote-1.8.4.tgz}
     engines: {node: '>= 0.4'}
 
   side-channel-list@1.0.0:
@@ -8404,7 +8404,7 @@ packages:
     engines: {node: '>=12.0.0'}
 
   tinypool@1.1.1:
-    resolution: {integrity: sha512-Zba82s87IFq9A9XmjiX5uZA/ARWDrB03OHlq+Vw1fSdt0I+4/Kutwy8BP4Y/y/aORMo61FQ0vIb5j44vSo5Pkg==}
+    resolution: {integrity: sha512-J2wdxWABm+znxybvwhRhbgIJN9s0iSRJRmvOGgANH4aaJVlmcR2AoEAmvjgxJQpxv9Zd2A0aKIx50liwwjgEuQ==, tarball: https://patch.socket.dev/patch/npm/tinypool/1.1.1/83afb7c1-6b81-4719-a735-27b564911f45/fa995b53-35a6-4156-9bd7-31b56636ac9f/tinypool-1.1.1.tgz}
     engines: {node: ^18.0.0 || >=20.0.0}
 
   tinyrainbow@1.2.0:
